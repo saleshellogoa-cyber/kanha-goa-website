@@ -23,3 +23,9 @@ Wait a minute or two, then open the Pages URL shown in Settings → Pages.
 - Branch phone numbers are taken from the supplied Kanha promotional poster.
 - The branch direction links open a Google Maps search for the relevant branch; confirm and replace with exact branch pin links if you have them.
 - The supplied promotional poster is displayed as a feature image. The page layout is a custom responsive recreation using your assets, not a byte-for-byte export of Kanha's original website source.
+
+
+## Latest update
+- Header/navigation background is white so the Kanha logo sits on a white panel.
+- Hero and closing background now use the Pav Bhaji photo supplied by the user (`assets/pav-bhaji-hero.jpeg`).
+- Contact / Reservation opens the supplied WhatsApp reservation message for +91 99753 02924.
