@@ -1,24 +1,25 @@
-# Kanha Goa website recreation — locally stored original images
+# Kanha Goa – website files
 
-This project references the original image files from the public Kanha Goa website. The actual image binaries are downloaded into `assets/` by the included script, then the site uses only local image paths.
+This website package uses the images you uploaded in this conversation. All supplied image files are copied into `assets/`, so the website does not depend on remote image hosting.
 
-## Automatic GitHub publishing (recommended)
-1. Create a new public repository named `kanha-goa-website`.
-2. Upload the contents of this folder to the repository root (including the hidden `.github` folder).
-3. Open **Settings → Pages**. Under **Build and deployment**, choose **GitHub Actions**.
-4. Open **Actions** and allow the workflow to run. It downloads the original image files into `assets/` and deploys the complete site.
-5. The live URL appears in **Settings → Pages** after the workflow succeeds.
+## Included
+- `index.html` – responsive single-page restaurant website
+- `style.css` – desktop and mobile styling
+- `script.js` – mobile navigation and current year
+- `assets/` – Kanha logo, promotional poster, 10 food photos and 3 branch photos
 
-## Download the images to your own computer first (optional)
-Install Python 3, then run from this folder:
+## Publish on GitHub Pages
+1. Open your GitHub repository.
+2. Choose **Add file → Upload files**.
+3. Upload `index.html`, `style.css`, `script.js`, `README.md`, and the complete `assets` folder.
+4. Click **Commit changes**.
+5. Open **Settings → Pages**.
+6. Under Build and deployment, choose **Deploy from a branch**.
+7. Choose branch `main` and folder `/(root)`, then Save.
 
-```bash
-python3 scripts/download_assets.py
-```
+Wait a minute or two, then open the Pages URL shown in Settings → Pages.
 
-After it completes, the `assets/` folder contains 17 original image files. You can then commit those files to GitHub as well.
-
-## Important
-- Image files are downloaded from `kanhagoa.com` when the script/workflow runs; this ZIP does not embed those binary image files because this environment cannot directly retrieve the source binaries.
-- If Kanha changes or removes an original image URL, the downloader will report the failure rather than silently substituting another image.
-- The project is an independent front-end recreation, not the original website source code.
+## Notes
+- Branch phone numbers are taken from the supplied Kanha promotional poster.
+- The branch direction links open a Google Maps search for the relevant branch; confirm and replace with exact branch pin links if you have them.
+- The supplied promotional poster is displayed as a feature image. The page layout is a custom responsive recreation using your assets, not a byte-for-byte export of Kanha's original website source.
