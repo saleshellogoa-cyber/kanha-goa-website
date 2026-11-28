@@ -29,3 +29,10 @@ Wait a minute or two, then open the Pages URL shown in Settings → Pages.
 - Header/navigation background is white so the Kanha logo sits on a white panel.
 - Hero and closing background now use the Pav Bhaji photo supplied by the user (`assets/pav-bhaji-hero.jpeg`).
 - Contact / Reservation opens the supplied WhatsApp reservation message for +91 99753 02924.
+
+
+## Online Ordering And Reservation Links
+- Zomato: https://zomato.onelink.me/xqzv/egyke0tw
+- Swiggy: https://www.swiggy.com/menu/905468?source=sharing
+- WhatsApp Reservation: https://wa.me/919975302924?text=Please%20Reserve%20A%20Table%20For%20Me
+- Branch order: Candolim, Calangute, Arpora Road
