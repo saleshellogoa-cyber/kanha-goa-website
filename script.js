@@ -1,0 +1,1 @@
+const t=document.getElementById('toggle'),n=document.getElementById('nav');t.addEventListener('click',()=>n.classList.toggle('open'));n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));
